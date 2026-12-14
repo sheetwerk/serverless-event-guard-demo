@@ -1,0 +1,12 @@
+{
+  "name": "serverless-event-guard-demo",
+  "version": "1.0.0",
+  "description": "Runnable Node 24 demonstration of serverless event echo-loop prevention, async fan-out queues, correlation IDs, and structured remote logging (Bugfender-ready).",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node src/benchmark.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
